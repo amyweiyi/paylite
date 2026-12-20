@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: paylite
+      POSTGRES_PASSWORD: paylite
+      POSTGRES_DB: paylite
+    ports:
+      - "5432:5432"
+    volumes:
+      - paylite-data:/var/lib/postgresql/data
+
+volumes:
+  paylite-data:
